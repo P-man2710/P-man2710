@@ -32,16 +32,16 @@ I use this space to document my cybersecurity journey, showcase practical projec
 Wazuh, Sophos Security Solutions (Sophos Central, Sophos Firewall, Sophos Endpoint).
 
 ### Network Security & Analysis
-Wireshark, Nmap, Zenmap, Cisco Packet Tracer, Snort.
+Wireshark, Tcpdump, Nmap, Zenmap, Cisco Packet Tracer, Snort.
 
 ### Active Directory & Windows Security
-Active Directory, Windows Event Viewer, Windows Security Utilities, Registry Persistence Analysis.
+Active Directory, Windows Event Viewer, Windows Sysinternals tools, Registry Persistence Analysis.
 
 ### Linux & System Security
-Kali Linux, Parrot OS, Ubuntu Linux, Linux Password Auditing, System Hardening.
+Kali Linux, Parrot OS, Ubuntu Linux, Windows OS, Linux Password Auditing, System Hardening.
 
 ### Malware Analysis & Threat Intelligence
-ANY.RUN, Hybrid Analysis, Joe Sandbox, Static Analysis, Dynamic Analysis, Malware Behavioural Analysis, IOC Analysis, Malware Infrastructure and C2 Research, TTPs Research.
+ANY.RUN, Hybrid Analysis, Joe Sandbox, Malware Analysis (Static and Dynamic), Malware Behavioural Analysis, Threat Hunting and Intelligence.
 
 ### Offensive Security & Password Auditing
 Metasploit, John the Ripper, Mimikatz, SearchSploit, Exploit-DB.
